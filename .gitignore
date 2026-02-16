@@ -1,0 +1,42 @@
+# ===============================
+# Python cache files
+# ===============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ===============================
+# Virtual Environment
+# ===============================
+venv/
+env/
+ENV/
+.venv/
+
+# ===============================
+# JSON Data Files (optional)
+# ===============================
+contacts_data.json
+contacts_export.csv
+
+# ===============================
+# Test & Coverage Reports
+# ===============================
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ===============================
+# IDE / Editor Files
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ===============================
+# OS Generated Files
+# ===============================
+.DS_Store
+Thumbs.db
